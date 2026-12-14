@@ -10,7 +10,7 @@
 
 <link rel="icon" type="image/png" href="/media/favicon.png">
 <meta property="og:title" content="Ahmed Safierrahman Abidi">
-<meta property="og:description" content="Computer Engineer · Linux infrastructure · Embedded systems · Tunis Metropolitan Area, Tunisia">
+<meta property="og:description" content="Computer Engineer · DevOps &amp; Infrastructure at MP&amp;D · Linux · Tunis Metropolitan Area, Tunisia">
 <meta property="og:url" content="https://safiabidi.com">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://safiabidi.com/media/preview.png">
@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ahmed Safierrahman Abidi">
-<meta name="twitter:description" content="Computer Engineer · Linux infrastructure · Embedded systems · Tunis Metropolitan Area, Tunisia">
+<meta name="twitter:description" content="Computer Engineer · DevOps &amp; Infrastructure at MP&amp;D · Linux · Tunis Metropolitan Area, Tunisia">
 <meta name="twitter:image" content="https://safiabidi.com/media/preview.png">
   
 <style>
@@ -727,9 +727,9 @@
   <div class="container">
     <a href="#" class="nav-logo">ASA.</a>
     <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#mirror">Mirror</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a href="/media/Safi_s_Resume.pdf" target="_blank" rel="noopener">CV</a>
@@ -743,17 +743,53 @@
   <div class="container">
     <div class="hero-prompt">init portfolio.v1</div>
     <h1>Ahmed<br><a class="personal-link" href="personal.html"><span class="safi-reveal"><span class="safi-eyes">Safi</span></span>errahman</a><br>Abidi.</h1>
-    <div class="hero-title">Computer Engineer · Tunis Metropolitan Area, Tunisia</div>
+    <div class="hero-title">Computer Engineer · DevOps &amp; Infrastructure · Tunis Metropolitan Area, Tunisia</div>
     <p class="hero-bio">
-      Systems thinker with broad technical exposure. <strong>Linux-native</strong>, infrastructure-minded, and comfortable across the stack. Studying Computer Engineering at <strong>ESPRIT</strong>, completed internship at <strong>STEG</strong> (Tunisia's national energy company). I run an <strong>Official Arch Linux mirror</strong>. I build things that talk to each other.
+      Systems thinker with broad technical exposure. <strong>Linux-native</strong>, infrastructure-minded, and comfortable across the stack. Currently working remotely at <strong>MP&amp;D</strong> on DevOps, infrastructure and security, while studying Computer Engineering at <strong>ESPRIT</strong>. Previously interned at <strong>STEG</strong> (Tunisia's national energy company). I run Tunisia's <strong>official Arch Linux mirror</strong>. I build things that talk to each other.
     </p>
     <div class="hero-links">
-      <a href="mailto:bassasafi@gmail.com" class="btn btn-primary">Get in touch</a>
+      <a href="mailto:safiabidi06@gmail.com" class="btn btn-primary">Get in touch</a>
       <a href="#projects" class="btn btn-secondary">View work</a>
     </div>
     <div class="status">
       <span class="status-dot"></span>
-      Open to opportunities · Based in Tunis
+      Engineer at MP&amp;D · Open to opportunities · Based in Tunis
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label reveal">01 / Experience</div>
+    <div class="exp-list">
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Jun 2026 – Present</div>
+        <div class="exp-content">
+          <h3>DevOps &amp; Infrastructure Engineer</h3>
+          <div class="exp-org">MP&amp;D, New Jersey, USA · Remote contract</div>
+          <ul class="exp-bullets">
+            <li>Remote contract role spanning DevOps, infrastructure, networking and security.</li>
+            <li>As I'm currently employed here, the specifics of my work are confidential and not listed.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Jul 2025 – Sep 2025</div>
+        <div class="exp-content">
+          <h3>Software Engineer Intern</h3>
+          <div class="exp-org">STEG, National Electricity Government Agency</div>
+          <ul class="exp-bullets">
+            <li>Observed and documented the SCADA architecture used to supervise Tunisia's national power grid, including RTU data acquisition, IEC 60870-5 protocol framing, and real-time database management at the dispatching centre.</li>
+            <li>Studied Automatic Generation Control (AGC) logic and frequency regulation mechanisms, including how the 50 Hz grid frequency is maintained within a ±0.2 Hz band through automated correction signals to generating units.</li>
+            <li>Examined redundancy and failover design across the SCADA stack: hot-standby server pairs, dual geographic dispatching centres, and RTU backup communication paths via OPGW fibre and microwave links.</li>
+            <li>Reviewed IT infrastructure in a critical industrial environment, including the coexistence of Red Hat Linux and legacy Windows XP systems, network segmentation between OT and office environments, and cybersecurity constraints specific to operational technology.</li>
+          </ul>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -761,18 +797,18 @@
 <!-- MIRROR -->
 <section id="mirror">
   <div class="container">
-    <div class="section-label reveal">01 / Infrastructure</div>
+    <div class="section-label reveal">02 / Infrastructure</div>
     <div class="mirror-card reveal">
       <a href="https://archlinux.org/mirrors/safiabidi.com/" target="_blank" rel="noopener" class="card-link"></a>
       <div class="mirror-badge">Featured Project</div>
       <h3>Arch Linux Mirror</h3>
       <p>
-        Tunisia's first and only public Arch Linux package mirror, serving North Africa. Officially listed on Arch Linux. Built from scratch on a home server with rsync sync pipeline, automated systemd orchestration, live metrics dashboard, and full DNS/HTTPS setup. Served 70+ GB to 500+ unique IPs within the first two weeks of going live.
+        Tunisia's first and only public Arch Linux package mirror, serving North Africa as an officially listed Tier 2 mirror. Started on a home server, then migrated to a dedicated VPS as a Docker Compose stack with an rsync sync pipeline, Let's Encrypt via Cloudflare DNS, and Grafana/Prometheus monitoring with Discord alerting. Served 70+ GB to 500+ unique IPs within its first two weeks, and the totals below are live.
       </p>
         <div class="mirror-meta" id="mirror-meta">
     <div class="mirror-stat">
       <span class="mirror-stat-label">Stack</span>
-      <span class="mirror-stat-value">rsync / systemd / NGINX</span>
+      <span class="mirror-stat-value">Docker / rsync / NGINX</span>
     </div>
     <div class="mirror-stat">
       <span class="mirror-stat-label">Total Data Served</span>
@@ -789,10 +825,13 @@
   </div>
       <div class="project-tags">
         <span class="tag tag-yellow">Arch Linux</span>
+        <span class="tag tag-yellow">Docker Compose</span>
         <span class="tag tag-yellow">rsync</span>
-        <span class="tag tag-yellow">systemd</span>
         <span class="tag tag-yellow">NGINX</span>
-        <span class="tag tag-yellow">DNS</span>
+        <span class="tag tag-yellow">Grafana</span>
+        <span class="tag tag-yellow">Prometheus</span>
+        <span class="tag">Cloudflare DNS</span>
+        <span class="tag">systemd</span>
         <span class="tag">Bash</span>
         <span class="tag">Let's Encrypt</span>
         <span class="tag">UFW</span>
@@ -812,7 +851,7 @@
 <!-- PROJECTS -->
 <section id="projects">
   <div class="container">
-    <div class="section-label reveal">02 / Projects</div>
+    <div class="section-label reveal">03 / Projects</div>
     <div class="projects-grid">
 
       <div class="project-card reveal">
@@ -917,30 +956,6 @@
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="container">
-    <div class="section-label reveal">03 / Experience</div>
-    <div class="exp-list">
-
-      <div class="exp-item reveal">
-        <div class="exp-date">Jul 2025 – Sep 2025</div>
-        <div class="exp-content">
-          <h3>Software Engineer Intern</h3>
-          <div class="exp-org">STEG, National Electricity Government Agency</div>
-          <ul class="exp-bullets">
-            <li>Observed and documented the SCADA architecture used to supervise Tunisia's national power grid, including RTU data acquisition, IEC 60870-5 protocol framing, and real-time database management at the dispatching centre.</li>
-            <li>Studied Automatic Generation Control (AGC) logic and frequency regulation mechanisms, including how the 50 Hz grid frequency is maintained within a ±0.2 Hz band through automated correction signals to generating units.</li>
-            <li>Examined redundancy and failover design across the SCADA stack: hot-standby server pairs, dual geographic dispatching centres, and RTU backup communication paths via OPGW fibre and microwave links.</li>
-            <li>Reviewed IT infrastructure in a critical industrial environment, including the coexistence of Red Hat Linux and legacy Windows XP systems, network segmentation between OT and office environments, and cybersecurity constraints specific to operational technology.</li>
-          </ul>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- EDUCATION -->
 <section id="education">
   <div class="container">
@@ -978,16 +993,75 @@
       <div class="skill-group reveal">
         <h4>Programming</h4>
         <ul class="skill-list split">
-          <li>C / C++</li>
+          <li>C</li>
+          <li>C++</li>
           <li>Python</li>
-          <li>PHP</li>
           <li>JavaScript</li>
-          <li>HTML / CSS</li>
+          <li>PHP</li>
           <li>SQL</li>
-          <li>SQLite</li>
+          <li>Bash</li>
+          <li>HTML / CSS</li>
           <li>Qt</li>
           <li>CMake</li>
-          <li>Bash</li>
+        </ul>
+      </div>
+
+      <div class="skill-group reveal">
+        <h4>Web</h4>
+        <ul class="skill-list split">
+          <li>React</li>
+          <li>Vite</li>
+          <li>Node.js</li>
+          <li>npm / pnpm</li>
+          <li>Flask</li>
+          <li>Playwright</li>
+          <li>MariaDB</li>
+          <li>SQLite</li>
+        </ul>
+      </div>
+
+      <div class="skill-group reveal">
+        <h4>DevOps / Cloud</h4>
+        <ul class="skill-list split">
+          <li>Docker</li>
+          <li>Docker Compose</li>
+          <li>Kubernetes</li>
+          <li>Proxmox VE</li>
+          <li>Pterodactyl</li>
+          <li>Git / Gitea</li>
+          <li>Grafana</li>
+          <li>Prometheus</li>
+          <li>Alerting</li>
+          <li>Code review</li>
+        </ul>
+      </div>
+
+      <div class="skill-group reveal">
+        <h4>Systems / IT</h4>
+        <ul class="skill-list split">
+          <li>Arch Linux / Hyprland</li>
+          <li>Debian / Ubuntu</li>
+          <li>Server operations</li>
+          <li>System administration</li>
+          <li>systemd</li>
+          <li>Incident response</li>
+          <li>High availability</li>
+        </ul>
+      </div>
+
+      <div class="skill-group reveal">
+        <h4>Networking / Security</h4>
+        <ul class="skill-list split">
+          <li>WireGuard</li>
+          <li>Tailscale</li>
+          <li>VLANs</li>
+          <li>NGINX</li>
+          <li>DNS / Cloudflare</li>
+          <li>TLS / Let's Encrypt</li>
+          <li>Firewall / UFW</li>
+          <li>rsync</li>
+          <li>Security audits</li>
+          <li>Hardening</li>
         </ul>
       </div>
 
@@ -1001,32 +1075,6 @@
           <li>PIC microcontrollers</li>
           <li>Interrupt systems</li>
           <li>EEPROM</li>
-        </ul>
-      </div>
-
-      <div class="skill-group reveal">
-        <h4>Systems / IT</h4>
-        <ul class="skill-list split">
-          <li>Arch Linux / Hyprland</li>
-          <li>Debian / Ubuntu</li>
-          <li>Server operations</li>
-          <li>System administration</li>
-          <li>Network architecture</li>
-          <li>High availability</li>
-        </ul>
-      </div>
-
-      <div class="skill-group reveal">
-        <h4>Infrastructure</h4>
-        <ul class="skill-list split">
-          <li>rsync</li>
-          <li>systemd services</li>
-          <li>NGINX</li>
-          <li>DNS configuration</li>
-          <li>Reverse proxy</li>
-          <li>TLS/SSL</li>
-          <li>Firewall</li>
-          <li>Git</li>
         </ul>
       </div>
 
@@ -1054,9 +1102,9 @@
       <div class="skill-group reveal">
         <h4>Currently Exploring</h4>
         <ul class="skill-list split">
-          <li>Docker</li>
-          <li>Kubernetes</li>
           <li>Ansible</li>
+          <li>Offensive security</li>
+          <li>Local LLM agents</li>
         </ul>
       </div>
 
@@ -1082,7 +1130,7 @@
         <span class="terminal-prompt">safi@arch ~$</span>
         <span class="terminal-cmd">cat interests.txt</span>
       </div>
-      <div class="terminal-out">linux infrastructure, devops, embedded systems, game development, creative writing</div>
+      <div class="terminal-out">linux infrastructure, devops, security, embedded systems, game development, creative writing</div>
       <div class="terminal-line">
         <span class="terminal-prompt">safi@arch ~$</span>
         <span class="terminal-cmd">cat goals.txt</span>
@@ -1104,12 +1152,12 @@
       <div class="contact-text reveal">
         <h2>Let's talk.</h2>
         <p>Open to internship opportunities, engineering roles, and collaborations. Based in Tunis and available remotely or for relocation.</p>
-        <a href="mailto:bassasafi@gmail.com" class="btn btn-primary">Send an email</a>
+        <a href="mailto:safiabidi06@gmail.com" class="btn btn-primary">Send an email</a>
       </div>
       <div class="contact-links reveal">
-        <a href="mailto:bassasafi@gmail.com" class="contact-link">
+        <a href="mailto:safiabidi06@gmail.com" class="contact-link">
           <span class="contact-link-label">Email</span>
-          bassasafi@gmail.com
+          safiabidi06@gmail.com
         </a>
         <a href="https://github.com/Confused-Guy" target="_blank" rel="noopener" class="contact-link">
           <span class="contact-link-label">GitHub</span>
